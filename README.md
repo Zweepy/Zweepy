@@ -1,5 +1,5 @@
 ## Zweepy
-<img width="735" height="420" alt="image" src="https://github.com/user-attachments/assets/b97b9a52-f943-47ac-8ce1-044346dd259c" />
+<img width="730" height="400" alt="image" src="https://github.com/user-attachments/assets/b97b9a52-f943-47ac-8ce1-044346dd259c" />
 
 
 
